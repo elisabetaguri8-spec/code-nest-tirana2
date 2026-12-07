@@ -1,4 +1,4 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="sq" class="dark">
 <head>
 <meta charset="UTF-8">
@@ -28,6 +28,33 @@
 <meta name="twitter:title" content="Krijim Website në Tiranë | Code Nest Tirana">
 <meta name="twitter:description" content="Shërbime profesionale për krijim websitesh, editim videosh, karta biznesi dhe fletushka informuese.">
 <meta name="twitter:image" content="https://code-nest-tirana.vercel.app/code-nest-tirana2/images/og-cover.jpg">
+<!-- Brand image: lets Google associate this logo with Code Nest Tirana -->
+<meta property="og:logo" content="https://code-nest-tirana.vercel.app/images/logo-codenest-tirana.jpg">
+<link rel="image_src" href="https://code-nest-tirana.vercel.app/images/logo-codenest-tirana.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://code-nest-tirana.vercel.app/#organization",
+  "name": "Code Nest Tirana",
+  "alternateName": "CodeNest Tirana",
+  "url": "https://code-nest-tirana.vercel.app/",
+  "logo": {
+    "@type": "ImageObject",
+    "@id": "https://code-nest-tirana.vercel.app/images/logo-codenest-tirana.jpg",
+    "url": "https://code-nest-tirana.vercel.app/images/logo-codenest-tirana.jpg",
+    "contentUrl": "https://code-nest-tirana.vercel.app/images/logo-codenest-tirana.jpg",
+    "width": 512,
+    "height": 512,
+    "caption": "Code Nest Tirana logo - krijim website në Tiranë"
+  },
+  "image": "https://code-nest-tirana.vercel.app/images/logo-codenest-tirana.jpg",
+  "description": "Code Nest Tirana ofron krijim website, dizajn dhe marketing digjital në Tiranë, Shqipëri.",
+  "email": "roanguri5@gmail.com",
+  "telephone": "+355698543275",
+  "sameAs": ["https://wa.me/355698543275"]
+}
+</script>
 <link rel="icon" type="image/svg+xml" sizes="any" href="favicon.svg?v=4">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png?v=4">
 <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png?v=4">
@@ -573,6 +600,7 @@ html.light footer{background:rgba(225,233,246,.6)}
 .footer-content{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center}
 .footer-logo{display:flex;align-items:center;gap:8px;font-size:19px;font-weight:800;color:var(--silver,#d3dae6)}
 .footer-logo .logo-nest{color:#4a9bff}
+.footer-logo-img{width:104px;height:104px;object-fit:contain;border-radius:18px;border:1px solid var(--line-2,rgba(148,163,184,.26));background:rgba(255,255,255,.04);padding:4px;flex:none}
 html.light .footer-logo .logo-nest{color:#0a3fb8}
 .footer-links{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px;font-size:12.5px;color:var(--steel,#8f9bb3)}
 .footer-links a{transition:color .16s ease,text-shadow .16s ease}
@@ -1256,6 +1284,7 @@ html.light .footer-logo .logo-nest{color:#0a3fb8}
 
 <footer>
   <div class="wrap footer-content">
+    <img src="logo-codenest-tirana.jpg" alt="Code Nest Tirana logo - krijim website në Tiranë" width="512" height="512" decoding="async" class="footer-logo-img">
     <div class="footer-logo"><span class="logo-text" translate="no">Code <span class="logo-nest">Nest</span> <span class="logo-city">Tirana</span></span></div>
     <div class="footer-links">
       <a href="#home" data-i18n="nav.home">Home</a>
